@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use LoadLink, please cite it using this metadata."
+title: "LoadLink"
+type: software
+authors:
+  - family-names: Gadelrab
+    given-names: Yusuf
+repository-code: "https://github.com/Yusuf-Gadelrab/LoadLink"
+url: "https://github.com/Yusuf-Gadelrab/LoadLink"
+license: MIT

@@ -4,7 +4,7 @@ Prototype Python parser that extracts a small set of structured fields from frei
 
 **Attribution: this prototype came out of research work done for Hwy Haul (unpaid role). It is not a personal product and it is not a deployed Hwy Haul product.**
 
-**Status: illustrative prototype. No users, no deployments, no adoption or commercial validation claimed.**
+**Status: Prototype — no active users, deployments, adoption, or commercial validation.**
 
 ## What it does
 
